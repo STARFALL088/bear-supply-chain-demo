@@ -1,0 +1,7 @@
+# local clones used to regenerate SBOMs (re-clone with git --depth 1)
+sample/
+repos/
+# HTTP response cache
+out/cache/
+__pycache__/
+*.pyc

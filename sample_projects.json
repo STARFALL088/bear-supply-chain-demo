@@ -1,0 +1,52 @@
+[
+  {
+    "dir": "axios",
+    "ecosystem": "npm",
+    "repo": "axios/axios"
+  },
+  {
+    "dir": "koa",
+    "ecosystem": "npm",
+    "repo": "koajs/koa"
+  },
+  {
+    "dir": "httpx",
+    "ecosystem": "pypi",
+    "repo": "encode/httpx"
+  },
+  {
+    "dir": "flask",
+    "ecosystem": "pypi",
+    "repo": "pallets/flask"
+  },
+  {
+    "dir": "gin",
+    "ecosystem": "golang",
+    "repo": "gin-gonic/gin"
+  },
+  {
+    "dir": "echo",
+    "ecosystem": "golang",
+    "repo": "labstack/echo"
+  },
+  {
+    "dir": "gson",
+    "ecosystem": "maven",
+    "repo": "google/gson"
+  },
+  {
+    "dir": "guava",
+    "ecosystem": "maven",
+    "repo": "google/guava"
+  },
+  {
+    "dir": "ripgrep",
+    "ecosystem": "cargo",
+    "repo": "BurntSushi/ripgrep"
+  },
+  {
+    "dir": "bat",
+    "ecosystem": "cargo",
+    "repo": "sharkdp/bat"
+  }
+]
